@@ -9,6 +9,11 @@ const links: Record<string, { label: string; href: string }[]> = {
     { label: "DAATACENTER.io", href: "/#products" },
     { label: "SCHULNG", href: "/#products" },
     { label: "BUZSKALE", href: "/#products" },
+    { label: "3SIXTY", href: "/#products" },
+    { label: "YARN", href: "/#products" },
+    { label: "LETTERPRESS", href: "/#products" },
+    { label: "CAREERPILOT DIGITAL", href: "/#products" },
+    { label: "TRAILTOK", href: "/#products" },
   ],
   Company: [
     { label: "About", href: "/company" },
