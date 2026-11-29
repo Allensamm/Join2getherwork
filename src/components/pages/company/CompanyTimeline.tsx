@@ -6,6 +6,7 @@ const events = [
   { year: "2024", title: "Company formed", desc: "Join2GetherWork Limited was registered in Nigeria with one mandate — solve real problems." },
   { year: "2025", title: "First products begin", desc: "GRASSRUTS, DAATACENTER.io, SCHULNG, and BUZSKALE enter active development simultaneously." },
   { year: "2025", title: "Building in public", desc: "We open our roadmap and invite our community to help us prioritise what gets built next." },
+  { year: "2026", title: "The portfolio grows", desc: "3SIXTY, YARN, LETTERPRESS, CAREERPILOT DIGITAL and TRAILTOK join the studio's products in development." },
 ];
 
 export default function CompanyTimeline() {
