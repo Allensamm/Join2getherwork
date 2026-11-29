@@ -35,6 +35,45 @@ const products = [
     description:
       "A growth platform for Nigerian micro and small businesses. From invoicing and inventory to customer tracking and social selling — Buzskale gives small business owners the tools to scale without the complexity.",
     tags: ["SME Tools", "Invoicing", "Inventory", "Customer CRM", "Social Selling", "Scale"],
+  },  {
+    id: "3sixty",
+    name: "3SIXTY",
+    status: "IN DEVELOPMENT",
+    description:
+      "An AI headhunter for job seekers. Upload a CV and your agent scans thousands of open roles from verified company career boards, scores each match and explains why, rewrites the CV and drafts tailored cover letters without inventing facts, and prepares applications on autopilot.",
+    tags: ["AI Agent", "Job Matching", "CV Rewriting", "Cover Letters", "Auto-Apply", "SaaS"],
+  },
+  {
+    id: "yarn",
+    name: "YARN",
+    status: "IN DEVELOPMENT",
+    description:
+      "A Nigerian-first social conversation app. Post, reply and quote in Pidgin, English, Yoruba, Hausa or Igbo, follow people, discover what's trending in \"Wetin Dey Happen\", and chat privately, with a feed built around Nigerian voices and languages.",
+    tags: ["Social Network", "Pidgin First", "Local Languages", "Trends", "Messaging", "Nigeria"],
+  },
+  {
+    id: "letterpress",
+    name: "LETTERPRESS",
+    status: "IN DEVELOPMENT",
+    description:
+      "A private email studio for small teams. Write rich-text emails, schedule them, send personal one-to-one messages to a list, and keep replies organised in threaded conversations across several mailboxes, with attachments and delivery status in one place.",
+    tags: ["Email", "Scheduling", "Shared Inbox", "Threads", "Multiple Mailboxes", "Outreach"],
+  },
+  {
+    id: "careerpilot",
+    name: "CAREERPILOT DIGITAL",
+    status: "IN DEVELOPMENT",
+    description:
+      "A digital product marketplace with more than 300 original downloads, from planners and workbooks to editable wedding invitations, clipart and printable art. Every file is generated in the browser, previewed before download, and free during launch.",
+    tags: ["Digital Products", "Planners", "Printables", "SVG Art", "Templates", "Marketplace"],
+  },
+  {
+    id: "trailtok",
+    name: "TRAILTOK",
+    status: "IN DEVELOPMENT",
+    description:
+      "A mobile movie discovery app. Swipe through trailers, find something to watch tonight and open it straight in YouTube. Built for Android, with over-the-air updates.",
+    tags: ["Mobile App", "Movies", "Trailers", "Discovery", "Android", "Entertainment"],
   },
 ];
 
@@ -210,7 +249,7 @@ export default function Products() {
                 </div>
               </motion.div>
             ) : (
-              /* ── EXPANDED: all 4 cards ── */
+              /* ── EXPANDED: all product cards ── */
               <motion.div
                 key="expanded"
                 className="grid grid-cols-2 md:grid-cols-4 gap-4"
