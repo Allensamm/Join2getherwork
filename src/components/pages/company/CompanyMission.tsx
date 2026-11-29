@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const pillars = [
   { label: "Founded", value: "2024", desc: "Born out of frustration with technology that ignores ordinary people." },
   { label: "Based in", value: "Nigeria", desc: "Lagos-founded, building for all 36 states and beyond." },
-  { label: "Products", value: "4", desc: "Four products in development, each targeting a real and urgent problem." },
+  { label: "Products", value: "9", desc: "Nine products in development, each targeting a real and urgent problem." },
   { label: "Mission", value: "Simple", desc: "Can technology make life a little less hard? That is the only question we ask." },
 ];
 
